@@ -44,6 +44,8 @@ Tres librerías Python de código abierto constituyen una parte central de mi tr
 - **[Tensor-Network-Editor](https://github.com/DOKOS-TAYOS/Tensor-Network-Editor)**: diseño visual interactivo de tensor networks y generación de código Python para varios backends.
 - **[quantum-circuit-drawer](https://github.com/DOKOS-TAYOS/quantum-circuit-drawer)**: dibujo, análisis, comparación y exportación de circuitos cuánticos y sus resultados.
 
+**Primeros pasos:** [Visualización](https://github.com/DOKOS-TAYOS/Tensor-Network-Visualization#basic-usage) · [Editor](https://github.com/DOKOS-TAYOS/Tensor-Network-Editor#basic-use) · [Circuitos cuánticos](https://github.com/DOKOS-TAYOS/quantum-circuit-drawer#quick-start).
+
 **Investigación relacionada:** [*Visual-to-Code Authoring, Tensor-Network Debugging, and Quantum-Circuit Inspection Tools in Python*](https://arxiv.org/abs/2606.08760) (2026, preprint en arXiv), que presenta esta familia de herramientas.
 
 [Ver mis paquetes Python publicados en PyPI](https://pypi.org/user/DOKOS-TAYOS/).
