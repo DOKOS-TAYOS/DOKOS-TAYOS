@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Featured the two published Microsoft Store apps and linked the support catalogue. Added the Windows editions in preparation.
-- Added the December 2026 preprint on layer-wise language model compression with a description based on its abstract.
+- Simplified the maintained software section by removing its separate quick-start links.
 - Updated the applied AI section with Knotbase, Message Extraction Pipeline, and DocRefactor in both languages.
 
 ## 2026-11-08
