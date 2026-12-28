@@ -45,8 +45,6 @@ Three open-source Python libraries are a central part of my work. They are publi
 - **[Tensor-Network-Editor](https://github.com/DOKOS-TAYOS/Tensor-Network-Editor)**: interactive visual authoring of tensor networks, with Python code generation for multiple backends.
 - **[quantum-circuit-drawer](https://github.com/DOKOS-TAYOS/quantum-circuit-drawer)**: drawing, analysis, comparison and export of quantum-circuit representations and results.
 
-**First steps:** [Visualization](https://github.com/DOKOS-TAYOS/Tensor-Network-Visualization#basic-usage) · [Editor](https://github.com/DOKOS-TAYOS/Tensor-Network-Editor#basic-use) · [Quantum circuits](https://github.com/DOKOS-TAYOS/quantum-circuit-drawer#quick-start).
-
 **Related research:** [*Visual-to-Code Authoring, Tensor-Network Debugging, and Quantum-Circuit Inspection Tools in Python*](https://arxiv.org/abs/2606.08760) (2026, arXiv preprint), which presents this family of tools.
 
 [Browse my published Python packages on PyPI](https://pypi.org/user/DOKOS-TAYOS/).
@@ -66,7 +64,6 @@ I’m preparing Store editions of [Tensor Network Editor](https://github.com/DOK
 
 My research centres on tensor-network methods, quantum algorithms and simulation, discrete optimization (including QUBO, QUDO and Tensor QUDO), and efficient scientific computation. Selected recent work:
 
-- **[Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](https://arxiv.org/abs/2612.30995)**. Co-authored arXiv preprint, December 2026. Compressing individual layers had very different effects on model performance, and metrics weighted by activations or Fisher information better identified sensitive layers. We proposed a matrix product operator (MPO) compression method that uses activation statistics and requires no fine-tuning, along with a Fisher-inspired variant. In Qwen3 experiments, the activation-aware method reduced perplexity relative to weight-only MPO and prevented collapse in especially sensitive layers. Overall gains were modest, and some early attention layers remained sensitive.
 - **[Simulating the finite-resolution HHL spectral filter with tensor networks and qudits](https://doi.org/10.1088/1402-4896/aea197)**. *Physica Scripta*, published September 2026. [Earlier arXiv version](https://arxiv.org/abs/2309.05290).
 - **[Análisis comparativo de QAOA mediante la formulación Tensor QUDO para una variante del TSP aplicable a motores de búsqueda de viajes](https://revistas.unlp.edu.ar/JAIIO/article/view/22473)**. *JAIIO / ASQC 2026*, published October 2026. Related jointly developed [research software](https://github.com/DOKOS-TAYOS/Hotels-TSP-Tensor-QUDO).
 - **[Visual-to-Code Authoring, Tensor-Network Debugging, and Quantum-Circuit Inspection Tools in Python](https://arxiv.org/abs/2606.08760)**. 2026, **preprint**, covering the three libraries above.
