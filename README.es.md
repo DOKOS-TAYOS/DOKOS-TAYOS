@@ -23,6 +23,7 @@
 
 <p align="center">
   <a href="#software">Software</a> ·
+  <a href="#windows-apps">Microsoft Store</a> ·
   <a href="#research">Investigación</a> ·
   <a href="#engineering">IA aplicada e ingeniería</a> ·
   <a href="#teaching">Docencia</a> ·
@@ -50,11 +51,22 @@ Tres librerías Python de código abierto constituyen una parte central de mi tr
 
 [Ver mis paquetes Python publicados en PyPI](https://pypi.org/user/DOKOS-TAYOS/).
 
+<a id="windows-apps"></a>
+## Aplicaciones para Windows en Microsoft Store
+
+Publico aplicaciones científicas de escritorio gratuitas para Windows. Estas dos están disponibles en Microsoft Store en España.
+
+- **[RegressionLab](https://apps.microsoft.com/detail/9MWSB69HRS4R?gl=ES&hl=es-ES)** para ajustar curvas, estimar incertidumbres y representar datos experimentales. [Código fuente](https://github.com/DOKOS-TAYOS/RegressionLab)
+- **[DifferentialLab](https://apps.microsoft.com/detail/9NMFN3JQW7N9?gl=ES&hl=es-ES)** para resolver ecuaciones diferenciales y en diferencias con métodos numéricos y visualizar sus soluciones. [Código fuente](https://github.com/DOKOS-TAYOS/DifferentialLab)
+
+Estoy preparando las ediciones de Microsoft Store de [Tensor Network Editor](https://github.com/DOKOS-TAYOS/Tensor-Network-Editor) y [TransTools](https://github.com/DOKOS-TAYOS/TransTools). El [catálogo y repositorio de soporte](https://github.com/DOKOS-TAYOS/Microsoft-Store) recoge su disponibilidad y documenta el empaquetado para Windows y las pruebas de instalación.
+
 <a id="research"></a>
 ## Investigación y publicaciones
 
 Mi investigación se centra en métodos con tensor networks, algoritmos y simulación cuántica, optimización discreta (incluyendo QUBO, QUDO y Tensor QUDO) y computación científica eficiente. Algunos trabajos recientes:
 
+- **[Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](https://arxiv.org/abs/2612.30995)**. Preprint en coautoría en arXiv, diciembre de 2026. Comprimir distintas capas tuvo efectos muy desiguales sobre el rendimiento, y las métricas ponderadas por las activaciones o por información de Fisher identificaron mejor las capas más sensibles. Propusimos un método de compresión con operadores producto de matrices (MPO) que usa estadísticas de activación sin ajuste fino, junto con una variante inspirada en la información de Fisher. En Qwen3, el método basado en las activaciones redujo la perplejidad frente al MPO basado solo en pesos y evitó el colapso en capas especialmente sensibles. La mejora global fue modesta y algunas capas de atención tempranas siguieron siendo sensibles.
 - **[Simulating the finite-resolution HHL spectral filter with tensor networks and qudits](https://doi.org/10.1088/1402-4896/aea197)**. *Physica Scripta*, publicado en septiembre de 2026. [Versión anterior en arXiv](https://arxiv.org/abs/2309.05290).
 - **[Análisis comparativo de QAOA mediante la formulación Tensor QUDO para una variante del TSP aplicable a motores de búsqueda de viajes](https://revistas.unlp.edu.ar/JAIIO/article/view/22473)**. *JAIIO / ASQC 2026*, publicado en octubre de 2026. [Software de investigación](https://github.com/DOKOS-TAYOS/Hotels-TSP-Tensor-QUDO) desarrollado conjuntamente.
 - **[Visual-to-Code Authoring, Tensor-Network Debugging, and Quantum-Circuit Inspection Tools in Python](https://arxiv.org/abs/2606.08760)**. 2026, **preprint** sobre las tres librerías anteriores.
@@ -66,12 +78,11 @@ Para consultar el conjunto de publicaciones: [Google Scholar](https://scholar.go
 <a id="engineering"></a>
 ## IA aplicada e ingeniería técnica
 
-Además de la algoritmia científica, trabajo en procesos de ingeniería aplicada: sistemas estructurados de conocimiento e instrucciones, recuperación indexada de contexto, desarrollo asistido por IA, automatización, comprobaciones deterministas y revisión humana. También participo en coordinación técnica, estudios de viabilidad, prototipado y transferencia en proyectos de I+D.
+Diseño flujos de trabajo que facilitan encontrar las instrucciones adecuadas, comprobar resultados y revisar decisiones.
 
-- **[knotbase](https://github.com/DOKOS-TAYOS/knotbase)**: piloto público para distribuir una selección de workflows de instrucciones indexadas. Es **experimental**, no un producto validado de extremo a extremo.
-- **Herramientas Python científicas**: las librerías anteriores ejemplifican mi trabajo en interfaces reutilizables, inspección, documentación y desarrollo reproducible.
-
-Los proyectos privados, trabajos con clientes y sistemas internos no se presentan aquí como productos de software públicos.
+- **[Knotbase](https://github.com/DOKOS-TAYOS/knotbase)** es una biblioteca de instrucciones indexadas y reutilizables para investigación, escritura, desarrollo de software y tareas en GitHub.
+- **[Message Extraction Pipeline](https://github.com/DOKOS-TAYOS/message-extraction-pipeline)** es un piloto que convierte mensajes entrantes en borradores de pedidos estructurados con seudonimización local, validación determinista y aprobación humana.
+- **[DocRefactor](https://github.com/DOKOS-TAYOS/docrefactor)** es una versión en desarrollo para inventariar y planificar la organización de colecciones de documentos en local, con revisión humana.
 
 <a id="teaching"></a>
 ## Docencia y divulgación científica
@@ -102,10 +113,8 @@ Esta es una **selección editorial**, no un inventario exhaustivo ni actualizado
 </details>
 
 <details>
-<summary><strong>Aplicaciones científicas, herramientas educativas y trabajos anteriores</strong></summary>
+<summary><strong>Herramientas educativas y software científico anterior</strong></summary>
 
-- [RegressionLab](https://github.com/DOKOS-TAYOS/RegressionLab): ajuste de curvas, incertidumbre y visualización científica (finalizado y archivado).
-- [DifferentialLab](https://github.com/DOKOS-TAYOS/DifferentialLab): flujos para EDO, problemas de contorno, ecuaciones en diferencias y EDP (finalizado y archivado).
 - [Mini-Qiskit with Tensor Networks](https://github.com/DOKOS-TAYOS/Mini-Qiskit_with_Tensor_Networks): simulación educativa de circuitos con vectores de estado y tensor networks (archivado).
 - [Shor Algorithm](https://github.com/DOKOS-TAYOS/Shor-Algorithm): implementaciones educativas que conservan la atribución de código de terceros en el repositorio (archivado).
 - [Experimento FPUT](https://github.com/DOKOS-TAYOS/Experimento-FPUT): simulación numérica en Fortran y Python (archivado).

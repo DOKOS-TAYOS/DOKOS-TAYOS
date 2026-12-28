@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Featured the two published Microsoft Store apps and linked the support catalogue. Added the Windows editions in preparation.
+- Added the December 2026 preprint on layer-wise language model compression with a description based on its abstract.
+- Updated the applied AI section with Knotbase, Message Extraction Pipeline, and DocRefactor in both languages.
+
 ## 2026-11-08
 
 - Refreshed both English and Spanish profile READMEs with current research, scientific software, technical coordination, applied AI, and education.
